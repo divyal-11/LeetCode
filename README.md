@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/divyal-11/LeetCode/tree/master/0079-word-search) |
+| [0112-path-sum](https://github.com/divyal-11/LeetCode/tree/master/0112-path-sum) |
 | [0872-leaf-similar-trees](https://github.com/divyal-11/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/divyal-11/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/divyal-11/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/divyal-11/LeetCode/tree/master/0112-path-sum) |
 | [0450-delete-node-in-a-bst](https://github.com/divyal-11/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0872-leaf-similar-trees](https://github.com/divyal-11/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/divyal-11/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/divyal-11/LeetCode/tree/master/0112-path-sum) |
 | [0450-delete-node-in-a-bst](https://github.com/divyal-11/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0872-leaf-similar-trees](https://github.com/divyal-11/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/divyal-11/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -313,5 +316,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/divyal-11/LeetCode/tree/master/0112-path-sum) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/divyal-11/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 <!---LeetCode Topics End-->
