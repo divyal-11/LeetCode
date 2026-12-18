@@ -345,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0177-nth-highest-salary](https://github.com/divyal-11/LeetCode/tree/master/0177-nth-highest-salary) |
 | [0584-find-customer-referee](https://github.com/divyal-11/LeetCode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/divyal-11/LeetCode/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/divyal-11/LeetCode/tree/master/1148-article-views-i) |
