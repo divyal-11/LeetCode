@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/divyal-11/LeetCode/tree/master/0060-permutation-sequence) |
 | [0223-rectangle-area](https://github.com/divyal-11/LeetCode/tree/master/0223-rectangle-area) |
 | [0282-expression-add-operators](https://github.com/divyal-11/LeetCode/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/divyal-11/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/divyal-11/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/divyal-11/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0556-next-greater-element-iii](https://github.com/divyal-11/LeetCode/tree/master/0556-next-greater-element-iii) |
@@ -353,4 +354,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/divyal-11/LeetCode/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/divyal-11/LeetCode/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/divyal-11/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/divyal-11/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
